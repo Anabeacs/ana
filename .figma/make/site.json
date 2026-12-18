@@ -1,0 +1,10 @@
+{
+  "description": "Sistema integrado de PCP, produção, qualidade e expedição para acompanhar ordens, programar máquinas, controlar etapas e agilizar entregas.",
+  "robots": {
+    "index": false
+  },
+  "accessibility": {
+    "addBypassLinks": false,
+    "ignoreReducedMotion": false
+  }
+}
